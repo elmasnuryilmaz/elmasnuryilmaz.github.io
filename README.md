@@ -1,6 +1,6 @@
 # elmasnuryilmaz.github.io
 
-Personal website for Elmasnur Yılmaz — RNA biologist & computational genomicist.
+Personal website for Elmasnur Yilmaz, PhD — bioinformatician & RNA biologist.
 Single self-contained `index.html` (no build step, no dependencies).
 
 ## Files
